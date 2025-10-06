@@ -11,7 +11,7 @@ except Exception:
     pass
 
 # ========= CONFIG =========
-OPENAI_API_KEY = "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"      # <---- PÉGALA AQUÍ
+OPENAI_API_KEY = "key-aqui"      # <---- PÉGALA AQUÍ
 VOICE          = "shimmer"
 MODEL_TTS      = "gpt-4o-mini-tts"
 MODEL_STT      = "gpt-4o-mini-transcribe"
